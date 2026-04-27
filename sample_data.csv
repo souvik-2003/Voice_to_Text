@@ -1,0 +1,1001 @@
+audio_filename,language,duration_sec,original_transcript,cleaned_transcript,confidence_score
+voice_sample_0001.mp3,bn,67.9,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.74
+voice_sample_0002.wav,bn,34.5,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.89
+voice_sample_0003.wav,en,147.4,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.97
+voice_sample_0004.m4a,bn,76.5,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.89
+voice_sample_0005.wav,en,161.6,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.85
+voice_sample_0006.wav,ta,67.9,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.68
+voice_sample_0007.m4a,or,53.9,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.99
+voice_sample_0008.m4a,bn,22.6,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.83
+voice_sample_0009.m4a,kn,94.0,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.86
+voice_sample_0010.mp3,en,161.5,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.77
+voice_sample_0011.mp3,kn,164.9,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.88
+voice_sample_0012.m4a,or,124.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.78
+voice_sample_0013.wav,en,133.2,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.89
+voice_sample_0014.m4a,en,89.0,I will drop you at the aeroport,I will drop you at the airport.,0.89
+voice_sample_0015.wav,ml,170.4,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.87
+voice_sample_0016.m4a,ta,96.2,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.75
+voice_sample_0017.wav,pa,134.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.94
+voice_sample_0018.m4a,hi,30.7,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.84
+voice_sample_0019.wav,bn,119.2,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.69
+voice_sample_0020.mp3,hi,89.5,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.82
+voice_sample_0021.m4a,as,110.4,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.91
+voice_sample_0022.wav,or,27.8,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.71
+voice_sample_0023.mp3,or,64.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.85
+voice_sample_0024.wav,pa,16.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.83
+voice_sample_0025.wav,en,174.4,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.74
+voice_sample_0026.m4a,en,109.7,I will drop you at the aeroport,I will drop you at the airport.,0.78
+voice_sample_0027.mp3,bn,123.0,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.88
+voice_sample_0028.wav,kn,25.4,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.78
+voice_sample_0029.mp3,as,131.5,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.67
+voice_sample_0030.mp3,kn,124.1,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.66
+voice_sample_0031.mp3,mr,176.1,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.77
+voice_sample_0032.wav,ta,156.0,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.89
+voice_sample_0033.wav,hi,175.3,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.86
+voice_sample_0034.mp3,or,101.1,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.98
+voice_sample_0035.wav,ta,22.5,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.74
+voice_sample_0036.mp3,mr,60.7,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.85
+voice_sample_0037.mp3,mr,163.7,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.81
+voice_sample_0038.wav,ta,167.7,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.8
+voice_sample_0039.mp3,or,71.9,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.93
+voice_sample_0040.mp3,pa,129.2,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.67
+voice_sample_0041.wav,bn,146.6,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.69
+voice_sample_0042.m4a,bn,29.7,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.99
+voice_sample_0043.mp3,kn,6.8,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.74
+voice_sample_0044.mp3,pa,22.5,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.9
+voice_sample_0045.wav,bn,6.6,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.94
+voice_sample_0046.m4a,kn,138.5,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.82
+voice_sample_0047.mp3,bn,84.8,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.78
+voice_sample_0048.wav,ta,152.2,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.7
+voice_sample_0049.wav,kn,99.8,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.89
+voice_sample_0050.m4a,mr,11.8,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.65
+voice_sample_0051.m4a,ta,164.4,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.97
+voice_sample_0052.mp3,te,167.6,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.91
+voice_sample_0053.mp3,kn,91.5,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.7
+voice_sample_0054.wav,hi,31.6,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.87
+voice_sample_0055.mp3,en,46.8,The server is down and we need to fix it,The server is down and we need to fix it.,0.66
+voice_sample_0056.m4a,hi,9.8,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.88
+voice_sample_0057.mp3,te,158.4,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.72
+voice_sample_0058.wav,or,48.7,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.75
+voice_sample_0059.wav,en,17.4,I will drop you at the aeroport,I will drop you at the airport.,0.89
+voice_sample_0060.m4a,bn,176.9,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.78
+voice_sample_0061.wav,or,117.9,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.91
+voice_sample_0062.mp3,pa,118.7,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.78
+voice_sample_0063.wav,bn,33.7,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.77
+voice_sample_0064.mp3,ne,154.3,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.89
+voice_sample_0065.mp3,en,47.1,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.95
+voice_sample_0066.mp3,pa,50.8,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.93
+voice_sample_0067.mp3,te,145.5,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.84
+voice_sample_0068.m4a,pa,23.2,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.81
+voice_sample_0069.mp3,ta,131.2,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.88
+voice_sample_0070.mp3,te,62.7,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.96
+voice_sample_0071.wav,as,119.4,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.84
+voice_sample_0072.m4a,hi,106.5,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.65
+voice_sample_0073.m4a,en,108.5,The server is down and we need to fix it,The server is down and we need to fix it.,0.75
+voice_sample_0074.m4a,gu,98.4,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.91
+voice_sample_0075.mp3,mr,7.3,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.71
+voice_sample_0076.mp3,kn,160.5,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.83
+voice_sample_0077.wav,mr,46.2,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.98
+voice_sample_0078.m4a,te,36.1,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.71
+voice_sample_0079.m4a,pa,158.6,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.88
+voice_sample_0080.wav,te,149.0,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.69
+voice_sample_0081.mp3,bn,177.5,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.68
+voice_sample_0082.m4a,hi,163.5,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.8
+voice_sample_0083.mp3,hi,49.4,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.92
+voice_sample_0084.wav,ta,89.7,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.89
+voice_sample_0085.mp3,or,127.4,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.77
+voice_sample_0086.wav,or,26.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.89
+voice_sample_0087.wav,hi,61.6,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.92
+voice_sample_0088.m4a,te,21.0,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.66
+voice_sample_0089.m4a,en,22.5,The server is down and we need to fix it,The server is down and we need to fix it.,0.91
+voice_sample_0090.m4a,en,74.7,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.74
+voice_sample_0091.wav,ta,115.4,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.75
+voice_sample_0092.mp3,en,35.2,I will drop you at the aeroport,I will drop you at the airport.,0.99
+voice_sample_0093.m4a,ta,122.1,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.91
+voice_sample_0094.wav,bn,24.7,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.71
+voice_sample_0095.mp3,bn,76.5,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.98
+voice_sample_0096.wav,bn,61.8,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.72
+voice_sample_0097.m4a,as,24.1,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.75
+voice_sample_0098.mp3,en,150.3,I will drop you at the aeroport,I will drop you at the airport.,0.78
+voice_sample_0099.m4a,bn,132.1,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.95
+voice_sample_0100.m4a,bn,111.3,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.85
+voice_sample_0101.wav,mr,80.0,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.97
+voice_sample_0102.wav,ta,144.7,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.76
+voice_sample_0103.mp3,bn,77.5,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.95
+voice_sample_0104.mp3,or,99.2,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.69
+voice_sample_0105.m4a,kn,162.2,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.97
+voice_sample_0106.mp3,en,118.8,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.85
+voice_sample_0107.m4a,mr,96.5,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.77
+voice_sample_0108.mp3,hi,72.2,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.91
+voice_sample_0109.mp3,hi,165.4,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.92
+voice_sample_0110.mp3,hi,118.3,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.71
+voice_sample_0111.mp3,te,12.1,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.67
+voice_sample_0112.wav,or,48.3,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.68
+voice_sample_0113.m4a,pa,100.3,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.87
+voice_sample_0114.wav,as,170.7,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.74
+voice_sample_0115.mp3,hi,32.3,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.83
+voice_sample_0116.mp3,ta,80.1,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.72
+voice_sample_0117.m4a,mr,29.3,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.87
+voice_sample_0118.mp3,kn,113.0,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.97
+voice_sample_0119.wav,kn,172.5,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.81
+voice_sample_0120.mp3,kn,33.4,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.91
+voice_sample_0121.mp3,en,116.3,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.91
+voice_sample_0122.wav,mr,165.3,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.96
+voice_sample_0123.wav,bn,42.0,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.95
+voice_sample_0124.mp3,en,132.6,I will drop you at the aeroport,I will drop you at the airport.,0.76
+voice_sample_0125.m4a,bn,172.2,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.9
+voice_sample_0126.wav,mr,14.7,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.69
+voice_sample_0127.mp3,en,75.9,I will drop you at the aeroport,I will drop you at the airport.,0.79
+voice_sample_0128.wav,en,17.0,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.96
+voice_sample_0129.wav,ta,81.0,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.88
+voice_sample_0130.wav,mr,118.1,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.78
+voice_sample_0131.m4a,mr,76.9,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.73
+voice_sample_0132.mp3,gu,137.7,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.69
+voice_sample_0133.m4a,hi,146.5,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.66
+voice_sample_0134.wav,ta,37.5,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.89
+voice_sample_0135.wav,en,33.0,I will drop you at the aeroport,I will drop you at the airport.,0.7
+voice_sample_0136.wav,pa,158.7,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.84
+voice_sample_0137.wav,ta,20.3,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.74
+voice_sample_0138.wav,as,17.2,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.91
+voice_sample_0139.mp3,as,174.1,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.88
+voice_sample_0140.m4a,ml,72.0,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.78
+voice_sample_0141.mp3,kn,145.9,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.87
+voice_sample_0142.mp3,hi,139.7,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.94
+voice_sample_0143.mp3,hi,82.9,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.93
+voice_sample_0144.m4a,pa,54.2,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.83
+voice_sample_0145.mp3,en,136.1,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.68
+voice_sample_0146.m4a,ta,107.6,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.94
+voice_sample_0147.mp3,or,159.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.7
+voice_sample_0148.m4a,hi,150.1,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.75
+voice_sample_0149.mp3,te,151.1,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.7
+voice_sample_0150.wav,gu,7.7,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.65
+voice_sample_0151.mp3,ne,139.4,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.93
+voice_sample_0152.wav,ne,20.0,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.86
+voice_sample_0153.wav,ne,61.2,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.69
+voice_sample_0154.wav,mr,95.8,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.71
+voice_sample_0155.mp3,te,119.5,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.87
+voice_sample_0156.mp3,en,165.6,The server is down and we need to fix it,The server is down and we need to fix it.,0.66
+voice_sample_0157.m4a,pa,33.5,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.91
+voice_sample_0158.wav,en,5.4,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.98
+voice_sample_0159.wav,as,160.1,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.74
+voice_sample_0160.wav,hi,85.7,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.85
+voice_sample_0161.m4a,ml,7.2,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.74
+voice_sample_0162.m4a,bn,109.4,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.78
+voice_sample_0163.wav,mr,6.9,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.82
+voice_sample_0164.wav,kn,111.4,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.67
+voice_sample_0165.mp3,or,120.3,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.78
+voice_sample_0166.mp3,en,12.9,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.87
+voice_sample_0167.wav,bn,66.3,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.83
+voice_sample_0168.m4a,en,165.6,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.78
+voice_sample_0169.wav,mr,144.4,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.66
+voice_sample_0170.wav,en,110.4,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.84
+voice_sample_0171.m4a,en,143.7,I will drop you at the aeroport,I will drop you at the airport.,0.71
+voice_sample_0172.m4a,gu,175.0,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.81
+voice_sample_0173.wav,hi,32.1,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.72
+voice_sample_0174.wav,te,122.3,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.79
+voice_sample_0175.wav,te,91.0,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.75
+voice_sample_0176.mp3,en,17.6,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.92
+voice_sample_0177.mp3,pa,155.3,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.8
+voice_sample_0178.m4a,bn,84.4,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.97
+voice_sample_0179.wav,kn,93.3,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.75
+voice_sample_0180.wav,bn,30.0,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.71
+voice_sample_0181.mp3,en,123.8,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.96
+voice_sample_0182.wav,ta,115.9,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.9
+voice_sample_0183.mp3,ne,30.2,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.67
+voice_sample_0184.mp3,hi,131.3,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.92
+voice_sample_0185.wav,mr,7.3,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.85
+voice_sample_0186.wav,en,146.9,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.96
+voice_sample_0187.wav,kn,55.6,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.96
+voice_sample_0188.mp3,en,87.8,I will drop you at the aeroport,I will drop you at the airport.,0.66
+voice_sample_0189.m4a,en,134.7,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.87
+voice_sample_0190.mp3,bn,153.1,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.76
+voice_sample_0191.wav,kn,150.9,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.87
+voice_sample_0192.m4a,bn,13.0,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.74
+voice_sample_0193.mp3,bn,51.6,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.79
+voice_sample_0194.wav,kn,123.1,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.94
+voice_sample_0195.wav,ta,175.1,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.66
+voice_sample_0196.mp3,pa,113.5,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.84
+voice_sample_0197.mp3,en,108.6,I will drop you at the aeroport,I will drop you at the airport.,0.86
+voice_sample_0198.mp3,ta,28.9,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.94
+voice_sample_0199.mp3,en,25.8,The server is down and we need to fix it,The server is down and we need to fix it.,0.76
+voice_sample_0200.m4a,te,48.7,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.88
+voice_sample_0201.m4a,ml,58.4,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.75
+voice_sample_0202.wav,ta,59.7,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.68
+voice_sample_0203.mp3,hi,15.3,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.78
+voice_sample_0204.wav,te,32.4,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.86
+voice_sample_0205.m4a,en,144.4,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.82
+voice_sample_0206.mp3,or,91.5,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.72
+voice_sample_0207.wav,or,176.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.94
+voice_sample_0208.mp3,en,65.8,I will drop you at the aeroport,I will drop you at the airport.,0.68
+voice_sample_0209.m4a,mr,52.1,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.81
+voice_sample_0210.mp3,hi,102.9,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.66
+voice_sample_0211.wav,ta,50.1,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.97
+voice_sample_0212.m4a,en,162.0,The server is down and we need to fix it,The server is down and we need to fix it.,0.78
+voice_sample_0213.m4a,te,17.3,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.88
+voice_sample_0214.wav,pa,167.6,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.68
+voice_sample_0215.mp3,pa,130.2,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.85
+voice_sample_0216.mp3,ta,68.1,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.75
+voice_sample_0217.m4a,mr,105.2,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.9
+voice_sample_0218.mp3,en,16.1,I will drop you at the aeroport,I will drop you at the airport.,0.82
+voice_sample_0219.wav,bn,76.8,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.88
+voice_sample_0220.mp3,hi,77.7,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.84
+voice_sample_0221.wav,ta,156.0,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.97
+voice_sample_0222.m4a,en,45.2,The server is down and we need to fix it,The server is down and we need to fix it.,0.74
+voice_sample_0223.mp3,or,99.0,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.92
+voice_sample_0224.wav,gu,158.1,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.74
+voice_sample_0225.mp3,te,176.5,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.7
+voice_sample_0226.mp3,te,85.7,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.96
+voice_sample_0227.m4a,pa,165.4,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.75
+voice_sample_0228.mp3,mr,22.9,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.91
+voice_sample_0229.wav,en,166.8,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.94
+voice_sample_0230.mp3,en,116.4,The server is down and we need to fix it,The server is down and we need to fix it.,0.7
+voice_sample_0231.wav,as,134.4,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.92
+voice_sample_0232.mp3,en,114.4,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.69
+voice_sample_0233.m4a,or,72.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.91
+voice_sample_0234.m4a,as,52.8,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.78
+voice_sample_0235.m4a,bn,145.9,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.7
+voice_sample_0236.m4a,en,162.8,The server is down and we need to fix it,The server is down and we need to fix it.,0.84
+voice_sample_0237.wav,hi,78.8,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.97
+voice_sample_0238.mp3,mr,93.3,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.78
+voice_sample_0239.m4a,en,151.6,The server is down and we need to fix it,The server is down and we need to fix it.,0.97
+voice_sample_0240.mp3,kn,53.5,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.99
+voice_sample_0241.wav,te,144.9,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.71
+voice_sample_0242.mp3,kn,43.8,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.66
+voice_sample_0243.mp3,en,71.1,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.66
+voice_sample_0244.mp3,en,178.2,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.67
+voice_sample_0245.mp3,hi,151.1,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.7
+voice_sample_0246.m4a,pa,17.5,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.7
+voice_sample_0247.wav,kn,106.6,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.92
+voice_sample_0248.m4a,ta,69.7,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.73
+voice_sample_0249.wav,te,62.9,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.86
+voice_sample_0250.m4a,en,117.9,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.9
+voice_sample_0251.wav,bn,17.0,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.93
+voice_sample_0252.wav,gu,173.8,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.84
+voice_sample_0253.mp3,hi,107.1,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.95
+voice_sample_0254.mp3,bn,147.3,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.78
+voice_sample_0255.wav,te,154.7,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.95
+voice_sample_0256.m4a,en,150.9,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.66
+voice_sample_0257.m4a,bn,151.8,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.84
+voice_sample_0258.wav,hi,7.6,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.97
+voice_sample_0259.m4a,kn,149.8,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.72
+voice_sample_0260.wav,kn,128.2,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.86
+voice_sample_0261.wav,mr,103.5,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.89
+voice_sample_0262.mp3,bn,72.8,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.79
+voice_sample_0263.mp3,bn,61.8,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.9
+voice_sample_0264.m4a,en,75.8,I will drop you at the aeroport,I will drop you at the airport.,0.95
+voice_sample_0265.mp3,te,127.8,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.98
+voice_sample_0266.wav,ta,78.0,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.94
+voice_sample_0267.mp3,en,115.4,The server is down and we need to fix it,The server is down and we need to fix it.,0.74
+voice_sample_0268.m4a,pa,134.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.83
+voice_sample_0269.m4a,hi,53.1,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.76
+voice_sample_0270.mp3,mr,15.3,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.96
+voice_sample_0271.wav,pa,106.6,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.92
+voice_sample_0272.m4a,en,55.5,I will drop you at the aeroport,I will drop you at the airport.,0.82
+voice_sample_0273.wav,pa,45.6,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.79
+voice_sample_0274.mp3,pa,99.0,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.98
+voice_sample_0275.wav,kn,28.2,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.84
+voice_sample_0276.mp3,pa,50.5,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.95
+voice_sample_0277.mp3,hi,9.4,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.88
+voice_sample_0278.m4a,bn,92.1,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.99
+voice_sample_0279.mp3,pa,68.6,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.81
+voice_sample_0280.wav,mr,60.2,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.94
+voice_sample_0281.mp3,te,90.0,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.7
+voice_sample_0282.m4a,en,147.2,I will drop you at the aeroport,I will drop you at the airport.,0.88
+voice_sample_0283.wav,pa,40.8,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.75
+voice_sample_0284.m4a,kn,73.8,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.71
+voice_sample_0285.mp3,bn,168.9,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.71
+voice_sample_0286.mp3,te,169.1,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.78
+voice_sample_0287.mp3,kn,115.5,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.78
+voice_sample_0288.m4a,kn,9.6,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.72
+voice_sample_0289.m4a,te,119.4,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.88
+voice_sample_0290.wav,pa,134.6,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.94
+voice_sample_0291.wav,en,136.2,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.9
+voice_sample_0292.mp3,kn,54.5,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.73
+voice_sample_0293.mp3,gu,66.2,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.9
+voice_sample_0294.wav,as,75.8,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.96
+voice_sample_0295.m4a,bn,143.6,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.66
+voice_sample_0296.m4a,mr,131.6,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.71
+voice_sample_0297.m4a,pa,47.2,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.78
+voice_sample_0298.m4a,hi,15.1,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.95
+voice_sample_0299.wav,or,178.0,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.88
+voice_sample_0300.wav,or,38.6,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.99
+voice_sample_0301.wav,bn,31.8,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.86
+voice_sample_0302.wav,bn,6.3,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.92
+voice_sample_0303.m4a,en,47.2,I will drop you at the aeroport,I will drop you at the airport.,0.8
+voice_sample_0304.mp3,te,106.8,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.84
+voice_sample_0305.wav,kn,134.2,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.96
+voice_sample_0306.mp3,kn,125.3,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.93
+voice_sample_0307.wav,en,170.2,The server is down and we need to fix it,The server is down and we need to fix it.,0.76
+voice_sample_0308.mp3,pa,16.5,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.84
+voice_sample_0309.wav,en,130.1,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.94
+voice_sample_0310.m4a,hi,121.8,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.82
+voice_sample_0311.mp3,pa,103.8,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.98
+voice_sample_0312.mp3,or,132.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.91
+voice_sample_0313.mp3,en,158.6,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.96
+voice_sample_0314.mp3,or,158.4,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.92
+voice_sample_0315.mp3,en,53.2,The server is down and we need to fix it,The server is down and we need to fix it.,0.93
+voice_sample_0316.mp3,or,157.1,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.73
+voice_sample_0317.mp3,en,37.8,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.87
+voice_sample_0318.m4a,hi,38.8,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.68
+voice_sample_0319.mp3,bn,104.2,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.95
+voice_sample_0320.wav,te,12.8,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.9
+voice_sample_0321.mp3,or,105.8,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.74
+voice_sample_0322.mp3,ta,170.6,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.85
+voice_sample_0323.wav,en,52.4,I will drop you at the aeroport,I will drop you at the airport.,0.7
+voice_sample_0324.mp3,en,13.2,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.91
+voice_sample_0325.wav,kn,144.2,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.74
+voice_sample_0326.m4a,te,56.8,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.75
+voice_sample_0327.m4a,gu,81.6,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.89
+voice_sample_0328.mp3,gu,159.4,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.73
+voice_sample_0329.wav,bn,47.4,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.9
+voice_sample_0330.m4a,hi,69.8,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.74
+voice_sample_0331.m4a,or,78.7,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.7
+voice_sample_0332.mp3,bn,170.4,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.76
+voice_sample_0333.wav,hi,91.6,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.94
+voice_sample_0334.m4a,gu,135.3,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.85
+voice_sample_0335.mp3,gu,13.9,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.96
+voice_sample_0336.mp3,en,110.1,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.66
+voice_sample_0337.mp3,ne,74.7,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.95
+voice_sample_0338.wav,hi,164.5,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.69
+voice_sample_0339.wav,en,100.0,I will drop you at the aeroport,I will drop you at the airport.,0.79
+voice_sample_0340.mp3,mr,103.5,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.97
+voice_sample_0341.wav,mr,77.9,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.86
+voice_sample_0342.wav,pa,83.2,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.67
+voice_sample_0343.mp3,pa,56.2,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.88
+voice_sample_0344.mp3,hi,125.5,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.94
+voice_sample_0345.m4a,as,83.1,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.95
+voice_sample_0346.m4a,ta,67.7,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.77
+voice_sample_0347.m4a,ta,93.2,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.92
+voice_sample_0348.mp3,en,42.3,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.9
+voice_sample_0349.wav,ne,114.9,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.93
+voice_sample_0350.m4a,mr,97.2,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.69
+voice_sample_0351.wav,mr,24.0,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.84
+voice_sample_0352.wav,pa,65.1,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.84
+voice_sample_0353.m4a,ta,27.0,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.83
+voice_sample_0354.mp3,en,85.9,The server is down and we need to fix it,The server is down and we need to fix it.,0.88
+voice_sample_0355.m4a,en,15.3,The server is down and we need to fix it,The server is down and we need to fix it.,0.92
+voice_sample_0356.m4a,en,38.3,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.79
+voice_sample_0357.mp3,gu,92.5,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.79
+voice_sample_0358.mp3,bn,108.9,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.75
+voice_sample_0359.m4a,kn,42.8,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.81
+voice_sample_0360.mp3,ta,97.5,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.67
+voice_sample_0361.wav,or,47.7,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.79
+voice_sample_0362.m4a,hi,72.0,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.9
+voice_sample_0363.wav,te,64.5,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.71
+voice_sample_0364.wav,ne,119.7,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.84
+voice_sample_0365.m4a,hi,108.5,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.98
+voice_sample_0366.wav,mr,65.2,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.76
+voice_sample_0367.wav,en,104.9,The server is down and we need to fix it,The server is down and we need to fix it.,0.77
+voice_sample_0368.m4a,kn,157.0,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.79
+voice_sample_0369.wav,pa,90.8,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.9
+voice_sample_0370.m4a,ta,77.8,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.97
+voice_sample_0371.wav,hi,92.0,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.65
+voice_sample_0372.mp3,te,16.5,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.93
+voice_sample_0373.m4a,as,114.8,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.72
+voice_sample_0374.mp3,ta,160.3,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.87
+voice_sample_0375.mp3,hi,113.4,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.76
+voice_sample_0376.mp3,pa,116.8,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.79
+voice_sample_0377.wav,bn,174.1,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.81
+voice_sample_0378.wav,en,101.3,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.92
+voice_sample_0379.wav,ml,61.1,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.87
+voice_sample_0380.wav,en,13.4,I will drop you at the aeroport,I will drop you at the airport.,0.88
+voice_sample_0381.wav,en,36.6,The server is down and we need to fix it,The server is down and we need to fix it.,0.79
+voice_sample_0382.mp3,ta,10.5,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.68
+voice_sample_0383.mp3,en,35.9,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.92
+voice_sample_0384.wav,or,153.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.93
+voice_sample_0385.wav,en,98.6,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.69
+voice_sample_0386.mp3,or,93.6,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.84
+voice_sample_0387.mp3,kn,174.9,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.84
+voice_sample_0388.mp3,kn,34.6,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.84
+voice_sample_0389.mp3,mr,47.8,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.8
+voice_sample_0390.m4a,te,45.9,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.78
+voice_sample_0391.m4a,hi,114.1,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.71
+voice_sample_0392.m4a,te,90.0,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.71
+voice_sample_0393.mp3,en,40.7,I will drop you at the aeroport,I will drop you at the airport.,0.69
+voice_sample_0394.wav,mr,107.9,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.77
+voice_sample_0395.m4a,ta,6.9,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.92
+voice_sample_0396.wav,hi,87.3,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.88
+voice_sample_0397.wav,en,167.4,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.94
+voice_sample_0398.wav,bn,178.7,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.85
+voice_sample_0399.m4a,en,106.8,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.94
+voice_sample_0400.wav,te,79.7,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.89
+voice_sample_0401.wav,en,54.8,The server is down and we need to fix it,The server is down and we need to fix it.,0.97
+voice_sample_0402.mp3,ta,123.9,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.65
+voice_sample_0403.wav,or,123.4,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.91
+voice_sample_0404.mp3,ta,48.3,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.78
+voice_sample_0405.m4a,pa,24.8,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.75
+voice_sample_0406.m4a,gu,137.7,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.87
+voice_sample_0407.wav,ml,160.0,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.68
+voice_sample_0408.mp3,te,176.1,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.79
+voice_sample_0409.mp3,kn,95.5,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.74
+voice_sample_0410.wav,mr,167.9,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.71
+voice_sample_0411.wav,gu,20.6,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.93
+voice_sample_0412.wav,pa,131.4,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.8
+voice_sample_0413.m4a,hi,16.3,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.72
+voice_sample_0414.mp3,pa,129.3,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.96
+voice_sample_0415.mp3,ml,16.6,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.75
+voice_sample_0416.mp3,pa,117.6,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.92
+voice_sample_0417.wav,mr,92.1,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.9
+voice_sample_0418.mp3,pa,69.4,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.8
+voice_sample_0419.mp3,or,57.3,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.83
+voice_sample_0420.mp3,hi,136.1,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.8
+voice_sample_0421.wav,pa,171.4,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.77
+voice_sample_0422.m4a,te,150.1,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.8
+voice_sample_0423.mp3,bn,46.0,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.96
+voice_sample_0424.mp3,mr,38.0,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.78
+voice_sample_0425.wav,pa,119.0,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.96
+voice_sample_0426.mp3,as,99.3,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.93
+voice_sample_0427.m4a,mr,161.3,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.9
+voice_sample_0428.m4a,en,62.0,The server is down and we need to fix it,The server is down and we need to fix it.,0.66
+voice_sample_0429.mp3,pa,119.1,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.85
+voice_sample_0430.wav,pa,84.2,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.83
+voice_sample_0431.m4a,or,132.9,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.94
+voice_sample_0432.mp3,ta,19.2,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.91
+voice_sample_0433.m4a,en,154.5,I will drop you at the aeroport,I will drop you at the airport.,0.72
+voice_sample_0434.mp3,or,59.6,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.95
+voice_sample_0435.m4a,hi,32.4,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.95
+voice_sample_0436.mp3,mr,54.6,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.66
+voice_sample_0437.wav,ne,137.6,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.84
+voice_sample_0438.wav,en,10.4,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.86
+voice_sample_0439.mp3,kn,105.8,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.79
+voice_sample_0440.wav,or,49.8,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.87
+voice_sample_0441.wav,mr,151.0,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.8
+voice_sample_0442.mp3,mr,38.6,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.76
+voice_sample_0443.m4a,en,94.9,The server is down and we need to fix it,The server is down and we need to fix it.,0.92
+voice_sample_0444.mp3,hi,8.1,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.69
+voice_sample_0445.wav,gu,173.3,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.68
+voice_sample_0446.wav,hi,145.7,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.84
+voice_sample_0447.wav,or,125.5,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.76
+voice_sample_0448.mp3,ta,105.3,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.81
+voice_sample_0449.m4a,hi,133.0,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.68
+voice_sample_0450.wav,or,48.2,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.97
+voice_sample_0451.wav,or,43.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.83
+voice_sample_0452.m4a,kn,65.3,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.95
+voice_sample_0453.m4a,ta,120.0,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.9
+voice_sample_0454.mp3,en,64.3,The server is down and we need to fix it,The server is down and we need to fix it.,0.92
+voice_sample_0455.mp3,hi,35.4,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.69
+voice_sample_0456.m4a,mr,173.9,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.78
+voice_sample_0457.m4a,te,114.7,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.7
+voice_sample_0458.wav,hi,114.3,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.89
+voice_sample_0459.m4a,te,75.8,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.95
+voice_sample_0460.mp3,as,79.3,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.68
+voice_sample_0461.mp3,te,71.4,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.84
+voice_sample_0462.m4a,pa,121.3,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.91
+voice_sample_0463.wav,or,80.4,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.81
+voice_sample_0464.wav,en,97.3,The server is down and we need to fix it,The server is down and we need to fix it.,0.73
+voice_sample_0465.mp3,ta,18.1,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.91
+voice_sample_0466.m4a,pa,20.7,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.95
+voice_sample_0467.wav,kn,39.5,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.93
+voice_sample_0468.wav,hi,46.6,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.72
+voice_sample_0469.m4a,hi,70.1,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.8
+voice_sample_0470.mp3,hi,158.0,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.65
+voice_sample_0471.wav,mr,121.5,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.86
+voice_sample_0472.m4a,te,157.6,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.99
+voice_sample_0473.m4a,hi,33.8,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.92
+voice_sample_0474.wav,pa,8.2,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.67
+voice_sample_0475.wav,bn,76.6,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.91
+voice_sample_0476.mp3,mr,26.4,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.7
+voice_sample_0477.m4a,mr,93.1,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.72
+voice_sample_0478.mp3,te,171.0,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.71
+voice_sample_0479.wav,te,127.1,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.83
+voice_sample_0480.mp3,or,39.3,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.87
+voice_sample_0481.mp3,kn,173.0,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.82
+voice_sample_0482.mp3,en,159.4,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.86
+voice_sample_0483.wav,te,57.2,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.72
+voice_sample_0484.m4a,te,36.5,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.66
+voice_sample_0485.mp3,en,11.5,I will drop you at the aeroport,I will drop you at the airport.,0.69
+voice_sample_0486.m4a,hi,8.9,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.85
+voice_sample_0487.mp3,en,15.2,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.72
+voice_sample_0488.wav,hi,14.2,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.67
+voice_sample_0489.wav,ne,120.0,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.87
+voice_sample_0490.wav,pa,89.3,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.95
+voice_sample_0491.m4a,as,18.6,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.94
+voice_sample_0492.m4a,or,105.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.75
+voice_sample_0493.m4a,te,103.3,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.86
+voice_sample_0494.wav,te,14.8,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.73
+voice_sample_0495.m4a,te,59.9,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.82
+voice_sample_0496.mp3,ml,152.0,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.74
+voice_sample_0497.m4a,en,105.1,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.74
+voice_sample_0498.m4a,ta,24.4,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.82
+voice_sample_0499.wav,mr,77.5,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.94
+voice_sample_0500.mp3,bn,175.8,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.91
+voice_sample_0501.mp3,mr,117.4,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.8
+voice_sample_0502.m4a,mr,131.0,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.75
+voice_sample_0503.mp3,hi,31.9,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.93
+voice_sample_0504.wav,en,119.9,The server is down and we need to fix it,The server is down and we need to fix it.,0.92
+voice_sample_0505.m4a,bn,120.1,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.85
+voice_sample_0506.mp3,kn,73.6,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.66
+voice_sample_0507.mp3,gu,73.9,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.89
+voice_sample_0508.m4a,en,19.6,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.65
+voice_sample_0509.mp3,ta,48.7,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.84
+voice_sample_0510.m4a,ta,170.5,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.77
+voice_sample_0511.m4a,ml,60.6,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.78
+voice_sample_0512.m4a,en,90.1,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.77
+voice_sample_0513.m4a,te,106.4,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.96
+voice_sample_0514.wav,en,164.2,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.9
+voice_sample_0515.m4a,kn,99.7,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.91
+voice_sample_0516.mp3,ml,88.0,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.89
+voice_sample_0517.wav,hi,35.5,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.72
+voice_sample_0518.m4a,kn,25.1,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.72
+voice_sample_0519.wav,bn,102.5,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.85
+voice_sample_0520.m4a,pa,52.8,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.71
+voice_sample_0521.m4a,mr,118.2,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.66
+voice_sample_0522.wav,kn,12.6,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.69
+voice_sample_0523.mp3,hi,11.3,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.85
+voice_sample_0524.mp3,en,124.1,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.95
+voice_sample_0525.wav,as,54.5,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.76
+voice_sample_0526.wav,en,73.0,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.71
+voice_sample_0527.m4a,ta,130.5,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.94
+voice_sample_0528.wav,kn,161.0,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.96
+voice_sample_0529.m4a,ta,13.7,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.91
+voice_sample_0530.mp3,pa,62.9,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.91
+voice_sample_0531.wav,hi,76.9,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.96
+voice_sample_0532.wav,en,29.7,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.67
+voice_sample_0533.mp3,hi,150.4,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.98
+voice_sample_0534.wav,en,157.8,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.91
+voice_sample_0535.wav,ne,161.8,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.68
+voice_sample_0536.m4a,gu,125.0,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.98
+voice_sample_0537.mp3,bn,80.0,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.94
+voice_sample_0538.wav,kn,54.6,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.9
+voice_sample_0539.mp3,mr,66.2,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.96
+voice_sample_0540.wav,pa,87.9,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.71
+voice_sample_0541.m4a,gu,60.2,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.87
+voice_sample_0542.m4a,en,120.3,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.68
+voice_sample_0543.wav,bn,149.3,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.99
+voice_sample_0544.mp3,bn,79.8,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.96
+voice_sample_0545.mp3,kn,136.6,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.84
+voice_sample_0546.mp3,te,107.6,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.86
+voice_sample_0547.mp3,mr,95.2,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.86
+voice_sample_0548.mp3,pa,83.4,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.97
+voice_sample_0549.m4a,ta,73.3,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.94
+voice_sample_0550.mp3,or,56.8,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.67
+voice_sample_0551.mp3,mr,125.1,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.78
+voice_sample_0552.wav,gu,152.1,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.82
+voice_sample_0553.mp3,gu,92.3,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.97
+voice_sample_0554.wav,en,109.7,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.86
+voice_sample_0555.mp3,ml,107.8,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.97
+voice_sample_0556.mp3,mr,24.1,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.95
+voice_sample_0557.wav,pa,77.4,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.91
+voice_sample_0558.m4a,ml,27.7,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.81
+voice_sample_0559.m4a,kn,55.8,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.81
+voice_sample_0560.mp3,hi,160.6,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.81
+voice_sample_0561.m4a,ta,147.1,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.93
+voice_sample_0562.mp3,pa,37.5,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.85
+voice_sample_0563.m4a,mr,142.4,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.82
+voice_sample_0564.m4a,ml,21.8,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.83
+voice_sample_0565.m4a,pa,130.3,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.74
+voice_sample_0566.m4a,or,16.7,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.77
+voice_sample_0567.wav,kn,28.7,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.86
+voice_sample_0568.m4a,te,76.4,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.73
+voice_sample_0569.wav,or,168.7,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.88
+voice_sample_0570.m4a,te,112.9,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.65
+voice_sample_0571.m4a,mr,150.1,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.95
+voice_sample_0572.m4a,en,49.2,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.74
+voice_sample_0573.m4a,pa,33.9,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.86
+voice_sample_0574.mp3,bn,75.3,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.98
+voice_sample_0575.m4a,te,65.1,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.91
+voice_sample_0576.m4a,ta,177.0,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.97
+voice_sample_0577.wav,mr,154.2,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.79
+voice_sample_0578.mp3,hi,12.4,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.77
+voice_sample_0579.m4a,en,68.1,I will drop you at the aeroport,I will drop you at the airport.,0.85
+voice_sample_0580.wav,hi,174.2,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.66
+voice_sample_0581.mp3,as,110.0,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.94
+voice_sample_0582.wav,en,75.5,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.86
+voice_sample_0583.m4a,or,140.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.76
+voice_sample_0584.mp3,ml,161.8,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.87
+voice_sample_0585.m4a,mr,60.8,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.97
+voice_sample_0586.m4a,bn,28.6,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.99
+voice_sample_0587.m4a,hi,174.9,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.7
+voice_sample_0588.wav,hi,171.8,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.94
+voice_sample_0589.m4a,en,179.8,The server is down and we need to fix it,The server is down and we need to fix it.,0.78
+voice_sample_0590.m4a,ml,71.0,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.94
+voice_sample_0591.mp3,kn,164.5,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.95
+voice_sample_0592.mp3,en,33.9,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.68
+voice_sample_0593.mp3,or,143.4,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.77
+voice_sample_0594.wav,ta,77.5,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.96
+voice_sample_0595.mp3,bn,129.1,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.71
+voice_sample_0596.m4a,ne,45.5,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.81
+voice_sample_0597.m4a,pa,70.0,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.92
+voice_sample_0598.wav,te,152.5,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.99
+voice_sample_0599.m4a,mr,96.8,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.75
+voice_sample_0600.wav,te,159.6,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.8
+voice_sample_0601.m4a,or,16.1,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.93
+voice_sample_0602.m4a,or,149.4,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.92
+voice_sample_0603.m4a,gu,90.9,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.86
+voice_sample_0604.wav,hi,5.4,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.89
+voice_sample_0605.mp3,hi,140.7,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.75
+voice_sample_0606.m4a,or,17.8,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.83
+voice_sample_0607.mp3,hi,50.6,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.75
+voice_sample_0608.m4a,ne,172.1,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.66
+voice_sample_0609.wav,hi,63.4,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.85
+voice_sample_0610.wav,hi,7.0,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.85
+voice_sample_0611.mp3,en,168.4,I will drop you at the aeroport,I will drop you at the airport.,0.96
+voice_sample_0612.wav,bn,124.5,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.72
+voice_sample_0613.m4a,te,5.7,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.97
+voice_sample_0614.m4a,en,75.5,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.87
+voice_sample_0615.mp3,bn,173.3,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.75
+voice_sample_0616.m4a,kn,77.4,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.83
+voice_sample_0617.wav,hi,57.2,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.67
+voice_sample_0618.mp3,or,148.3,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.94
+voice_sample_0619.wav,en,34.9,I will drop you at the aeroport,I will drop you at the airport.,0.96
+voice_sample_0620.m4a,hi,172.5,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.76
+voice_sample_0621.mp3,pa,27.5,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.87
+voice_sample_0622.m4a,kn,118.8,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.81
+voice_sample_0623.mp3,ta,139.2,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.78
+voice_sample_0624.m4a,kn,81.8,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.92
+voice_sample_0625.m4a,mr,29.3,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.94
+voice_sample_0626.mp3,te,155.4,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.89
+voice_sample_0627.mp3,ta,126.0,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.72
+voice_sample_0628.wav,en,117.9,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.8
+voice_sample_0629.m4a,ta,113.9,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.78
+voice_sample_0630.mp3,en,107.9,I will drop you at the aeroport,I will drop you at the airport.,0.97
+voice_sample_0631.mp3,ml,61.9,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.99
+voice_sample_0632.mp3,gu,17.0,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.98
+voice_sample_0633.wav,ne,62.1,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.66
+voice_sample_0634.m4a,bn,85.9,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.67
+voice_sample_0635.m4a,en,174.3,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.69
+voice_sample_0636.m4a,pa,145.8,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.93
+voice_sample_0637.m4a,gu,29.7,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.77
+voice_sample_0638.mp3,kn,127.8,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.78
+voice_sample_0639.wav,bn,103.9,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.98
+voice_sample_0640.wav,or,144.6,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.82
+voice_sample_0641.mp3,gu,150.2,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.97
+voice_sample_0642.mp3,en,53.9,I will drop you at the aeroport,I will drop you at the airport.,0.96
+voice_sample_0643.wav,bn,166.1,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.9
+voice_sample_0644.mp3,ta,58.6,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.86
+voice_sample_0645.m4a,ta,160.1,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.79
+voice_sample_0646.mp3,mr,147.7,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.67
+voice_sample_0647.wav,te,5.1,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.9
+voice_sample_0648.mp3,or,166.6,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.68
+voice_sample_0649.m4a,ml,91.9,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.73
+voice_sample_0650.mp3,bn,139.2,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.7
+voice_sample_0651.wav,kn,38.9,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.98
+voice_sample_0652.wav,ta,12.6,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.74
+voice_sample_0653.mp3,hi,144.7,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.69
+voice_sample_0654.m4a,hi,54.8,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.82
+voice_sample_0655.wav,bn,66.5,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.95
+voice_sample_0656.mp3,te,163.8,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.76
+voice_sample_0657.m4a,ta,106.6,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.82
+voice_sample_0658.mp3,en,65.8,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.72
+voice_sample_0659.m4a,or,56.5,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.88
+voice_sample_0660.mp3,te,107.6,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.9
+voice_sample_0661.wav,ml,139.2,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.89
+voice_sample_0662.mp3,bn,166.8,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.78
+voice_sample_0663.wav,en,175.7,The server is down and we need to fix it,The server is down and we need to fix it.,0.78
+voice_sample_0664.m4a,kn,96.2,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.87
+voice_sample_0665.m4a,hi,163.9,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.67
+voice_sample_0666.m4a,hi,37.7,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.86
+voice_sample_0667.m4a,pa,22.2,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.74
+voice_sample_0668.m4a,mr,98.2,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.75
+voice_sample_0669.m4a,ta,170.0,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.76
+voice_sample_0670.wav,pa,75.0,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.76
+voice_sample_0671.wav,bn,129.8,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.96
+voice_sample_0672.m4a,ta,111.2,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.88
+voice_sample_0673.m4a,te,124.5,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.85
+voice_sample_0674.wav,or,94.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.75
+voice_sample_0675.mp3,ta,166.5,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.86
+voice_sample_0676.mp3,ta,91.8,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.78
+voice_sample_0677.wav,pa,50.5,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.68
+voice_sample_0678.wav,gu,9.4,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.95
+voice_sample_0679.wav,ml,22.7,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.72
+voice_sample_0680.m4a,kn,38.2,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.94
+voice_sample_0681.mp3,pa,134.1,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.8
+voice_sample_0682.m4a,or,70.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.97
+voice_sample_0683.m4a,bn,68.7,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.92
+voice_sample_0684.mp3,ne,21.3,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.95
+voice_sample_0685.wav,gu,56.1,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.68
+voice_sample_0686.mp3,mr,154.1,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.83
+voice_sample_0687.m4a,kn,23.2,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.65
+voice_sample_0688.mp3,as,32.9,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.99
+voice_sample_0689.wav,hi,164.0,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.74
+voice_sample_0690.mp3,pa,153.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.71
+voice_sample_0691.wav,or,55.3,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.84
+voice_sample_0692.m4a,pa,91.8,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.85
+voice_sample_0693.mp3,mr,156.4,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.66
+voice_sample_0694.m4a,mr,60.0,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.88
+voice_sample_0695.mp3,ml,117.0,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.85
+voice_sample_0696.wav,en,14.0,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.73
+voice_sample_0697.wav,hi,153.5,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.9
+voice_sample_0698.m4a,pa,98.5,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.81
+voice_sample_0699.mp3,as,131.7,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.71
+voice_sample_0700.wav,mr,83.5,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.89
+voice_sample_0701.wav,gu,16.3,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.9
+voice_sample_0702.m4a,mr,15.5,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.88
+voice_sample_0703.mp3,bn,147.6,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.85
+voice_sample_0704.mp3,en,97.9,I will drop you at the aeroport,I will drop you at the airport.,0.78
+voice_sample_0705.m4a,pa,143.1,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.88
+voice_sample_0706.mp3,pa,72.4,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.93
+voice_sample_0707.m4a,te,122.4,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.7
+voice_sample_0708.m4a,ta,58.9,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.74
+voice_sample_0709.mp3,bn,24.5,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.82
+voice_sample_0710.m4a,te,103.6,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.76
+voice_sample_0711.wav,te,10.1,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.92
+voice_sample_0712.mp3,hi,88.5,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.69
+voice_sample_0713.mp3,mr,38.9,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.92
+voice_sample_0714.mp3,hi,117.5,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.88
+voice_sample_0715.wav,te,101.2,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.9
+voice_sample_0716.wav,mr,125.4,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.75
+voice_sample_0717.mp3,gu,117.7,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.8
+voice_sample_0718.m4a,en,148.4,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.91
+voice_sample_0719.m4a,te,164.6,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.82
+voice_sample_0720.mp3,bn,124.2,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.76
+voice_sample_0721.mp3,en,74.9,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.88
+voice_sample_0722.wav,hi,23.0,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.95
+voice_sample_0723.wav,ta,131.3,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.77
+voice_sample_0724.m4a,ml,18.6,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.69
+voice_sample_0725.m4a,bn,163.3,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.75
+voice_sample_0726.mp3,pa,63.0,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.9
+voice_sample_0727.mp3,pa,151.5,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.88
+voice_sample_0728.wav,te,177.7,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.97
+voice_sample_0729.m4a,bn,46.3,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.94
+voice_sample_0730.m4a,or,10.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.9
+voice_sample_0731.m4a,hi,148.2,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.94
+voice_sample_0732.mp3,en,69.6,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.78
+voice_sample_0733.m4a,pa,178.4,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.96
+voice_sample_0734.m4a,te,121.8,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.82
+voice_sample_0735.wav,kn,43.9,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.78
+voice_sample_0736.mp3,mr,23.7,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.93
+voice_sample_0737.wav,hi,41.4,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.66
+voice_sample_0738.m4a,or,174.7,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.99
+voice_sample_0739.m4a,mr,176.5,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.75
+voice_sample_0740.mp3,mr,104.6,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.88
+voice_sample_0741.wav,te,166.1,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.75
+voice_sample_0742.wav,en,134.1,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.73
+voice_sample_0743.wav,te,19.7,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.68
+voice_sample_0744.mp3,or,73.5,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.86
+voice_sample_0745.wav,or,13.3,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.84
+voice_sample_0746.mp3,hi,167.0,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.92
+voice_sample_0747.wav,kn,74.6,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.83
+voice_sample_0748.wav,as,164.3,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.72
+voice_sample_0749.mp3,kn,80.6,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.86
+voice_sample_0750.m4a,hi,99.7,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.93
+voice_sample_0751.mp3,en,103.2,The server is down and we need to fix it,The server is down and we need to fix it.,0.71
+voice_sample_0752.wav,mr,131.6,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.97
+voice_sample_0753.mp3,as,10.9,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.68
+voice_sample_0754.m4a,as,125.4,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.76
+voice_sample_0755.mp3,en,102.2,I will drop you at the aeroport,I will drop you at the airport.,0.73
+voice_sample_0756.m4a,bn,138.5,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.69
+voice_sample_0757.m4a,hi,157.5,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.82
+voice_sample_0758.m4a,kn,143.8,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.74
+voice_sample_0759.wav,hi,134.5,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.87
+voice_sample_0760.mp3,gu,86.2,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.95
+voice_sample_0761.mp3,te,81.5,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.73
+voice_sample_0762.m4a,pa,123.8,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.84
+voice_sample_0763.m4a,mr,17.0,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.86
+voice_sample_0764.mp3,kn,106.6,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.8
+voice_sample_0765.m4a,ta,125.4,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.99
+voice_sample_0766.wav,te,135.5,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.79
+voice_sample_0767.m4a,bn,124.8,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.85
+voice_sample_0768.mp3,ml,58.9,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.82
+voice_sample_0769.mp3,en,59.1,I will drop you at the aeroport,I will drop you at the airport.,0.73
+voice_sample_0770.wav,te,100.9,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.81
+voice_sample_0771.mp3,kn,111.5,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.7
+voice_sample_0772.mp3,te,43.9,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.81
+voice_sample_0773.mp3,ne,56.6,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.95
+voice_sample_0774.m4a,hi,147.1,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.88
+voice_sample_0775.mp3,en,56.4,I will drop you at the aeroport,I will drop you at the airport.,0.9
+voice_sample_0776.m4a,kn,18.6,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.95
+voice_sample_0777.wav,or,109.2,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.91
+voice_sample_0778.wav,en,119.2,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.82
+voice_sample_0779.m4a,hi,143.2,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.82
+voice_sample_0780.mp3,te,142.1,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.97
+voice_sample_0781.wav,kn,171.2,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.83
+voice_sample_0782.mp3,en,132.0,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.82
+voice_sample_0783.m4a,pa,39.9,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.85
+voice_sample_0784.wav,ml,135.7,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.74
+voice_sample_0785.m4a,pa,103.1,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.89
+voice_sample_0786.mp3,bn,19.7,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.77
+voice_sample_0787.wav,en,167.1,I will drop you at the aeroport,I will drop you at the airport.,0.66
+voice_sample_0788.wav,gu,89.7,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.97
+voice_sample_0789.wav,or,5.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.94
+voice_sample_0790.m4a,kn,47.8,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.74
+voice_sample_0791.mp3,en,58.1,I will drop you at the aeroport,I will drop you at the airport.,0.84
+voice_sample_0792.mp3,pa,53.3,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.79
+voice_sample_0793.wav,en,39.2,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.66
+voice_sample_0794.wav,or,106.0,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.94
+voice_sample_0795.m4a,kn,71.8,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.91
+voice_sample_0796.wav,en,103.4,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.82
+voice_sample_0797.wav,en,88.6,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.83
+voice_sample_0798.mp3,pa,134.7,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.75
+voice_sample_0799.wav,en,86.5,The server is down and we need to fix it,The server is down and we need to fix it.,0.66
+voice_sample_0800.wav,bn,66.6,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.72
+voice_sample_0801.mp3,pa,36.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.8
+voice_sample_0802.wav,pa,162.9,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.74
+voice_sample_0803.wav,bn,98.7,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.9
+voice_sample_0804.mp3,ml,82.9,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.72
+voice_sample_0805.wav,mr,59.3,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.87
+voice_sample_0806.mp3,kn,129.2,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.81
+voice_sample_0807.m4a,or,57.0,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.92
+voice_sample_0808.wav,en,122.3,I will drop you at the aeroport,I will drop you at the airport.,0.7
+voice_sample_0809.m4a,pa,60.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.9
+voice_sample_0810.wav,ta,65.4,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.7
+voice_sample_0811.mp3,en,100.3,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.91
+voice_sample_0812.wav,hi,140.6,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.66
+voice_sample_0813.m4a,en,137.6,The server is down and we need to fix it,The server is down and we need to fix it.,0.73
+voice_sample_0814.m4a,hi,9.6,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.91
+voice_sample_0815.mp3,ml,149.2,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.82
+voice_sample_0816.wav,bn,7.0,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.99
+voice_sample_0817.m4a,pa,23.9,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.92
+voice_sample_0818.wav,en,69.7,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.82
+voice_sample_0819.m4a,kn,113.0,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.85
+voice_sample_0820.wav,hi,145.4,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.79
+voice_sample_0821.m4a,en,22.8,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.88
+voice_sample_0822.wav,kn,25.0,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.75
+voice_sample_0823.wav,bn,146.9,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.79
+voice_sample_0824.wav,mr,38.7,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.93
+voice_sample_0825.mp3,te,108.8,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.69
+voice_sample_0826.m4a,en,135.3,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.69
+voice_sample_0827.mp3,bn,8.0,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.8
+voice_sample_0828.mp3,mr,58.5,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.93
+voice_sample_0829.wav,en,42.3,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.84
+voice_sample_0830.wav,ta,26.3,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.72
+voice_sample_0831.wav,pa,119.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.75
+voice_sample_0832.wav,en,175.5,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.74
+voice_sample_0833.wav,ta,159.1,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.73
+voice_sample_0834.mp3,pa,27.7,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.89
+voice_sample_0835.m4a,hi,56.9,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.68
+voice_sample_0836.mp3,kn,76.5,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.93
+voice_sample_0837.m4a,ta,164.1,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.79
+voice_sample_0838.m4a,kn,128.3,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.68
+voice_sample_0839.mp3,gu,129.4,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.76
+voice_sample_0840.wav,pa,48.1,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.81
+voice_sample_0841.mp3,gu,78.9,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.81
+voice_sample_0842.wav,kn,101.4,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.75
+voice_sample_0843.m4a,en,54.7,I will drop you at the aeroport,I will drop you at the airport.,0.85
+voice_sample_0844.mp3,kn,90.4,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.7
+voice_sample_0845.m4a,ta,41.3,வணக்கம நான் சென்னை செல்கிறேன்,வணக்கம் நான் சென்னை செல்கிறேன்,0.78
+voice_sample_0846.wav,bn,44.2,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.91
+voice_sample_0847.m4a,hi,8.8,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.72
+voice_sample_0848.wav,kn,91.9,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.83
+voice_sample_0849.mp3,bn,108.7,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.83
+voice_sample_0850.mp3,ne,95.2,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.74
+voice_sample_0851.m4a,en,7.1,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.9
+voice_sample_0852.wav,mr,153.5,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.84
+voice_sample_0853.m4a,pa,58.3,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.76
+voice_sample_0854.wav,pa,6.3,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.78
+voice_sample_0855.m4a,pa,51.0,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.88
+voice_sample_0856.wav,kn,141.3,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.98
+voice_sample_0857.wav,kn,12.6,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.7
+voice_sample_0858.m4a,ta,81.9,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.71
+voice_sample_0859.mp3,as,39.0,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.98
+voice_sample_0860.wav,en,79.6,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.79
+voice_sample_0861.wav,en,63.2,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.98
+voice_sample_0862.mp3,or,21.6,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.96
+voice_sample_0863.m4a,pa,166.1,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.82
+voice_sample_0864.m4a,pa,80.2,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.65
+voice_sample_0865.mp3,hi,108.9,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.76
+voice_sample_0866.mp3,te,163.9,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.82
+voice_sample_0867.mp3,pa,7.0,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.84
+voice_sample_0868.wav,kn,143.7,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.86
+voice_sample_0869.mp3,mr,162.6,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.95
+voice_sample_0870.m4a,en,94.2,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.75
+voice_sample_0871.m4a,as,123.0,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.84
+voice_sample_0872.wav,kn,138.5,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.81
+voice_sample_0873.wav,te,90.5,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.67
+voice_sample_0874.m4a,bn,179.1,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.88
+voice_sample_0875.wav,as,53.4,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.8
+voice_sample_0876.wav,ne,72.0,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.77
+voice_sample_0877.mp3,te,88.0,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.69
+voice_sample_0878.mp3,mr,76.6,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.69
+voice_sample_0879.wav,kn,109.8,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.97
+voice_sample_0880.mp3,kn,129.7,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.94
+voice_sample_0881.wav,te,78.5,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.74
+voice_sample_0882.m4a,kn,78.8,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.68
+voice_sample_0883.m4a,kn,173.0,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.67
+voice_sample_0884.m4a,or,13.6,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.67
+voice_sample_0885.mp3,or,161.5,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.94
+voice_sample_0886.wav,as,114.7,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.88
+voice_sample_0887.m4a,te,27.7,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.97
+voice_sample_0888.wav,bn,8.1,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.78
+voice_sample_0889.m4a,or,56.4,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.92
+voice_sample_0890.wav,kn,116.9,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.7
+voice_sample_0891.wav,kn,142.9,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.85
+voice_sample_0892.m4a,as,56.0,মই গুৱাহটী যাম,মই গুৱাহাটী যাম,0.98
+voice_sample_0893.mp3,pa,70.0,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.72
+voice_sample_0894.m4a,en,175.2,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.75
+voice_sample_0895.mp3,bn,58.4,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.92
+voice_sample_0896.wav,hi,84.2,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.73
+voice_sample_0897.m4a,mr,93.5,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.7
+voice_sample_0898.m4a,kn,102.0,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.96
+voice_sample_0899.wav,ta,34.4,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.96
+voice_sample_0900.mp3,pa,138.1,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.89
+voice_sample_0901.wav,kn,178.1,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.7
+voice_sample_0902.m4a,en,118.1,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.75
+voice_sample_0903.wav,hi,122.4,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.89
+voice_sample_0904.m4a,mr,30.5,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.77
+voice_sample_0905.wav,gu,133.9,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.74
+voice_sample_0906.m4a,mr,32.5,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.67
+voice_sample_0907.mp3,hi,60.1,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.73
+voice_sample_0908.mp3,kn,19.6,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.81
+voice_sample_0909.mp3,en,66.0,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.83
+voice_sample_0910.mp3,or,126.8,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.87
+voice_sample_0911.wav,en,115.3,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.92
+voice_sample_0912.wav,mr,54.3,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.67
+voice_sample_0913.mp3,te,47.8,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.78
+voice_sample_0914.mp3,te,154.9,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.87
+voice_sample_0915.mp3,mr,168.0,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.89
+voice_sample_0916.mp3,or,153.9,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.95
+voice_sample_0917.wav,or,98.4,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.91
+voice_sample_0918.m4a,or,74.3,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.95
+voice_sample_0919.wav,te,17.6,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.8
+voice_sample_0920.m4a,kn,129.3,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.86
+voice_sample_0921.m4a,kn,61.1,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.85
+voice_sample_0922.m4a,kn,60.1,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.72
+voice_sample_0923.mp3,en,115.1,I will drop you at the aeroport,I will drop you at the airport.,0.77
+voice_sample_0924.m4a,te,8.6,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.98
+voice_sample_0925.mp3,hi,99.7,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.68
+voice_sample_0926.wav,mr,114.0,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.95
+voice_sample_0927.mp3,hi,50.8,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.8
+voice_sample_0928.wav,hi,159.7,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.89
+voice_sample_0929.mp3,ta,59.6,பெங்கலூரு மிகவும் அழகானது,பெங்களூரு மிகவும் அழகானது,0.79
+voice_sample_0930.m4a,ml,158.2,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.82
+voice_sample_0931.mp3,te,160.5,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.76
+voice_sample_0932.m4a,hi,120.4,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.82
+voice_sample_0933.wav,te,103.4,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.76
+voice_sample_0934.mp3,ne,142.3,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.94
+voice_sample_0935.mp3,hi,176.5,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.86
+voice_sample_0936.mp3,or,92.2,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.78
+voice_sample_0937.wav,hi,117.0,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.89
+voice_sample_0938.wav,ml,135.0,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.92
+voice_sample_0939.m4a,or,63.6,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.97
+voice_sample_0940.mp3,mr,94.6,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.9
+voice_sample_0941.wav,ta,77.6,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.67
+voice_sample_0942.mp3,en,158.9,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.85
+voice_sample_0943.wav,or,108.5,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.84
+voice_sample_0944.mp3,ne,170.4,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.96
+voice_sample_0945.mp3,te,11.8,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.97
+voice_sample_0946.mp3,ml,129.7,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.92
+voice_sample_0947.m4a,bn,109.3,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.72
+voice_sample_0948.m4a,en,156.0,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.81
+voice_sample_0949.wav,hi,127.1,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.81
+voice_sample_0950.wav,te,94.2,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.72
+voice_sample_0951.m4a,hi,108.0,नमस्कार मेरा नाम राहुल है,नमस्ते मेरा नाम राहुल है,0.85
+voice_sample_0952.m4a,hi,84.7,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.87
+voice_sample_0953.mp3,pa,43.6,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.9
+voice_sample_0954.mp3,hi,104.7,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.8
+voice_sample_0955.mp3,ne,57.9,म काठमाण्डौ बाट आएको हुँ,म काठमाडौं बाट आएको हुँ,0.87
+voice_sample_0956.m4a,hi,178.4,यह बहुत सुन्दर है,यह बहुत सुंदर है,0.66
+voice_sample_0957.mp3,pa,94.3,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.86
+voice_sample_0958.mp3,ml,28.3,സ്കൂൾ എവിടെയാണ്?,സ്കൂൾ എവിടെയാണ്?,0.9
+voice_sample_0959.m4a,hi,9.2,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.83
+voice_sample_0960.wav,mr,21.7,माझे महाविद्यालय पुण्यात आहे,माझे महाविद्यालय पुणे येथे आहे,0.82
+voice_sample_0961.m4a,en,116.0,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.77
+voice_sample_0962.m4a,kn,109.1,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.71
+voice_sample_0963.wav,hi,103.1,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.71
+voice_sample_0964.mp3,en,130.0,so basically we r trying to optimize the model,"So basically, we are trying to optimize the model.",0.91
+voice_sample_0965.m4a,or,114.5,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.69
+voice_sample_0966.m4a,gu,135.9,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.77
+voice_sample_0967.wav,mr,166.2,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.72
+voice_sample_0968.m4a,bn,178.4,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.86
+voice_sample_0969.mp3,mr,93.6,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.8
+voice_sample_0970.mp3,kn,10.4,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.65
+voice_sample_0971.mp3,te,36.3,హైద్రాబాద్ లో ట్రాఫిక్ ఎక్కువ,హైదరాబాద్ లో ట్రాఫిక్ ఎక్కువ,0.83
+voice_sample_0972.mp3,pa,155.0,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.87
+voice_sample_0973.wav,en,60.8,uhh the quick brown fox jumps over the uh lazy dog,The quick brown fox jumps over the lazy dog.,0.68
+voice_sample_0974.m4a,gu,48.4,અમ્દાવાદ ખુબ મોટું શહેર છે,અમદાવાદ ખુબ મોટું શહેર છે,0.98
+voice_sample_0975.mp3,te,119.4,నేను రేపు వస్తాను,నేను రేపు వస్తాను,0.8
+voice_sample_0976.wav,en,20.8,The server is down and we need to fix it,The server is down and we need to fix it.,0.98
+voice_sample_0977.mp3,bn,138.6,নমস্কার আমি ভারত থেকে আসচি,নমস্কার আমি ভারত থেকে আসছি,0.93
+voice_sample_0978.wav,hi,130.5,मुम्बई के बाजार मे काफी भीड है,मुंबई के बाजार में काफी भीड़ है,0.9
+voice_sample_0979.mp3,kn,114.0,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,ನನಗೆ ಸ್ವಲ್ಪ ಸಮಯ ಕೊಡಿ,0.91
+voice_sample_0980.mp3,pa,66.4,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.67
+voice_sample_0981.wav,kn,81.2,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಲೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,ನಮಸ್ಕಾರ ನಾನು ಬೆಂಗಳೂರು ನಿಂದ ಬಂದಿದ್ದೇನೆ,0.95
+voice_sample_0982.mp3,pa,169.6,ਚੰਡੀਗੜ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,ਚੰਡੀਗੜ੍ਹ ਦੀਆਂ ਸੜਕਾਂ ਸਾਫ਼ ਹਨ,0.89
+voice_sample_0983.m4a,te,159.8,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.77
+voice_sample_0984.wav,bn,166.7,আকাষ খুব পরিষ্কার,আকাশ খুব পরিষ্কার,0.83
+voice_sample_0985.mp3,te,169.0,బెంగుళూరు చాలా చల్లగా ఉంది,బెంగళూరు చాలా చల్లగా ఉంది,0.83
+voice_sample_0986.m4a,en,38.1,don't forget to bye milk and eggs from the store,Don't forget to buy milk and eggs from the store.,0.93
+voice_sample_0987.m4a,mr,40.7,मी मुम्बई ला जात आहे,मी मुंबई ला जात आहे,0.78
+voice_sample_0988.wav,or,46.7,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.77
+voice_sample_0989.wav,or,11.1,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,ମୁଁ ଭୁବନେଶ୍ୱର ଯାଉଛି,0.96
+voice_sample_0990.wav,or,62.1,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.95
+voice_sample_0991.wav,hi,113.0,दिल्लि मे आज मोसम अच्छा है,दिल्ली में आज मौसम अच्छा है,0.81
+voice_sample_0992.m4a,or,28.3,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.83
+voice_sample_0993.mp3,or,16.7,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,ମୋତେ ଟିକେ ପାଣି ଦିଅନ୍ତୁ,0.92
+voice_sample_0994.wav,kn,51.0,ಆಸ್ಪತ್ರ ಎಲ್ಲಿದೆ?,ಆಸ್ಪತ್ರೆ ಎಲ್ಲಿದೆ?,0.89
+voice_sample_0995.m4a,ta,39.4,இது மிகவும் கடினமாக உள்ளது,இது மிகவும் கடினமாக உள்ளது,0.89
+voice_sample_0996.wav,mr,59.8,तुम्ही कसे आहात?,तुम्ही कसे आहात?,0.7
+voice_sample_0997.mp3,pa,119.7,ਮੈਂ ਅੰਮ੍ਰਿੱਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾ ਰਿਹਾ ਹਾਂ,0.96
+voice_sample_0998.wav,pa,118.9,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ,0.68
+voice_sample_0999.m4a,en,80.5,I will drop you at the aeroport,I will drop you at the airport.,0.96
+voice_sample_1000.wav,bn,106.6,কলকতা তে আজ বৃষ্টি হচ্চে,কলকাতা তে আজ বৃষ্টি হচ্ছে,0.84
